@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://gist.githubusercontent.com/ByeDearty/db47f48b584bb904b4076820818c2f6c/raw/plxua.lua"))()
